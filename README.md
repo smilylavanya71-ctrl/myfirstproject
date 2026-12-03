@@ -1,2 +1,2 @@
-testing CI CD automatic deployment
+testing CI CD
 
